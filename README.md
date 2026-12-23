@@ -188,6 +188,13 @@ Resize images by pixels, by percentage, or to a **target file size such as 20 KB
 - **Price:** Free, no sign-up.
 - 🔗 **[Open the Image Resizer](https://www.cacheplex.com/image-resizer/)**
 
+### PixelArtHive
+
+Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
+
+- **Price:** Free, no sign-up, nothing uploaded.
+- 🔗 **[Open PixelArtHive](https://pixelarthive.com/)**
+
 ### Background Remover
 
 Remove the background from a photo with an AI model that runs in your browser. Export a transparent PNG or put the subject on any colour, then clean up edges with a touch-up brush.
